@@ -1,0 +1,29 @@
+{
+  "Name": "Fast phonetic learning in infants",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Karin Wanrooij",
+    "Paul Boersma",
+    "Titia L. Van Zuijen"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.6084/m9.figshare.1157812.v3",
+      "URL": "https://figshare.com/articles/dataset/Fast_phonetic_learning_in_infants/1157812/3"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.3389/fpsyg.2014.00077",
+    "https://figshare.com/articles/dataset/Fast_phonetic_learning_in_infants/1157812/3",
+    "https://doi.org/10.31234/osf.io/gc5kp",
+    "https://doi.org/10.31234/osf.io/gc5kp_v1",
+    "https://doi.org/10.3389/fpsyg.2014.00511"
+  ],
+  "EthicsApprovals": [
+    "The study protocol was approved by the Ethical Committee of the Faculty of Social and Behavioral Sciences at the University of Amsterdam."
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
