@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Fast phonetic learning in infants",
-  "description": "EEG recordings from 22 infants collected during a mismatch-response discrimination test, following distributional vowel training. The study examines fast phonetic learning in infants aged roughly 2 to 3 months. An oddball paradigm was used, and recordings were made with a Biosemi ActiveTwo system. The data are packaged in BIDS format from the original figshare release. The task label 'p300' was inferred during conversion from the oddball paradigm described in the upstream record, since file names carry no task name. The upstream first-half ('a') and second-half ('b') files were consolidated into run-01 and run-02; 20 subjects have two runs and 2 subjects have only one run (42 recordings in total).",
-  "methods_description": "EEG was recorded with a Biosemi ActiveTwo system and downsampled from 8 kHz to 512 Hz using the Biosemi Decimator. The mismatch response (MMR) was measured in an oddball paradigm during a discrimination test after distributional vowel training. Each infant's recording was split into a first-half file and a second-half file.",
+  "description": "EEG recordings from 22 infants aged 2 to 3 months, collected during a mismatch response discrimination test in an oddball paradigm after distributional vowel training. The dataset supports study of fast phonetic learning in early infancy. Recordings were made with a Biosemi ActiveTwo system and downsampled to 512 Hz.",
+  "methods_description": "EEG was recorded with a Biosemi ActiveTwo system and downsampled from 8 kHz to 512 Hz with a Biosemi Decimator. The mismatch response (MMR) was measured in an oddball paradigm during a discrimination test after distributional vowel training. Each infant's recording was split into a first-half file and a second-half file.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -29,12 +29,6 @@
     },
     {
       "term": "distributional learning"
-    },
-    {
-      "term": "event-related potentials"
-    },
-    {
-      "term": "speech perception"
     }
   ],
   "related_identifiers": [
@@ -90,5 +84,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "aff177dcd3a72862392d1a741f721086e8ac7b24963e54c2d0f91e08477e61a9"
+  "source_hash": "57f6229efdca9a26b64ed8e866ae7d572cbf0ad9f3cf9dcf400e7d6b81599efb"
 }
