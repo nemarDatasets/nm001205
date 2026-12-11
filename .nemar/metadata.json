@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "Fast phonetic learning in infants",
-  "description": "EEG recordings from 22 infants aged 2 to 3 months, collected during a mismatch response discrimination test in an oddball paradigm after distributional vowel training. The dataset supports study of fast phonetic learning in early infancy. Recordings were made with a Biosemi ActiveTwo system and downsampled to 512 Hz.",
-  "methods_description": "EEG was recorded with a Biosemi ActiveTwo system and downsampled from 8 kHz to 512 Hz with a Biosemi Decimator. The mismatch response (MMR) was measured in an oddball paradigm during a discrimination test after distributional vowel training. Each infant's recording was split into a first-half file and a second-half file.",
+  "description": "EEG recordings from 22 infants collected during a discrimination test following distributional vowel training. The mismatch response (MMR) was measured in an oddball paradigm to study whether fast phonetic learning occurs in 2-to-3-month-old infants. Data were recorded with a Biosemi Active Two system and downsampled to 512 Hz, and are packaged here in BIDS format.",
+  "methods_description": "EEG was recorded with a Biosemi Active Two system and downsampled from 8 kHz to 512 Hz using a Biosemi Decimator. The mismatch response was measured in an oddball paradigm during a discrimination test after distributional vowel training. Each infant's recording was split into a first-half and a second-half file.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -29,6 +29,12 @@
     },
     {
       "term": "distributional learning"
+    },
+    {
+      "term": "speech perception"
+    },
+    {
+      "term": "ERP"
     }
   ],
   "related_identifiers": [
@@ -84,5 +90,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "57f6229efdca9a26b64ed8e866ae7d572cbf0ad9f3cf9dcf400e7d6b81599efb"
+  "source_hash": "2924e4724078fef6411a6c582bf60f2f8ee71d71eafb4beb8b39673e0152a2fe"
 }
