@@ -1,3 +1,6 @@
+1.0.5 2026-12-11
+  - Clarify README 'What this dataset is' wording to 22 participants (split part-a/part-b files consolidated into run-01/run-02) matching participants.tsv.
+
 1.0.4 2026-12-11
   - Consolidate 42 split part-a/part-b directories into 22 infant participants with run-01 (part a) and run-02 (part b) preserving all 42 BDF recordings and annex objects.
   - Regenerate derivatives/neuralreport/ on consolidated hierarchy, scrub boilerplate, ensure pure CC-BY-4.0 LICENSE, and bump Version to 1.0.4.
