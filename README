@@ -34,7 +34,9 @@ Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars with original rec
 - Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
 - Ethics approvals recorded in dataset_description.json: The study protocol was approved by the Ethical Committee of the Faculty of Social and Behavioral Sciences at the University of Amsterdam.
 
-## At a glance
+## At a glance (verified file counts)
+
+- Exact counts on disk: 22 participants, 42 EEG BDF recordings (no sessions; 2 runs per subject for 20 subjects, 1 run for 2 subjects), 1 task (`p300`), 512.0 Hz, Biosemi.
 
 - 22 participant(s); 42 EEG recording(s); task(s): p300; device (sidecar): Biosemi; sampling 512.0 Hz (raw recordings packaged into BIDS; details in Conversion above).
 
