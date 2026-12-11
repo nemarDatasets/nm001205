@@ -11,7 +11,8 @@
   "SourceDatasets": [
     {
       "DOI": "10.6084/m9.figshare.1157812.v3",
-      "URL": "https://figshare.com/articles/dataset/Fast_phonetic_learning_in_infants/1157812/3"
+      "URL": "https://figshare.com/articles/dataset/Fast_phonetic_learning_in_infants/1157812/3",
+      "Version": "3"
     }
   ],
   "ReferencesAndLinks": [
@@ -24,6 +25,6 @@
   "EthicsApprovals": [
     "The study protocol was approved by the Ethical Committee of the Faculty of Social and Behavioral Sciences at the University of Amsterdam."
   ],
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
 }

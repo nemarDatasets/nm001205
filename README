@@ -10,10 +10,10 @@ This BIDS dataset contains 42 recordings (42 BDF) from 42 subject labels, 11.7 h
 
 ## Citation and contact
 
-Karin Wanrooij, Paul Boersma, Titia L. Van Zuijen. "Fast phonetic learning in infants". https://figshare.com/articles/dataset/Fast_phonetic_learning_in_infants/1157812/3. This deposit is a signal-identical BIDS conversion of that release.
+Karin Wanrooij, Paul Boersma, Titia L. Van Zuijen. "Fast phonetic learning in infants". https://figshare.com/articles/dataset/Fast_phonetic_learning_in_infants/1157812/3. This deposit packages that release into BIDS format.
 
 ## Source
-Upstream record: Fast phonetic learning in infants, https://doi.org/10.6084/m9.figshare.1157812.v3 (CC-BY-4.0), retrieved 2026-12-05.
+Upstream record: Fast phonetic learning in infants, https://doi.org/10.6084/m9.figshare.1157812.v3 (version 3, CC-BY-4.0), retrieved 2026-12-05.
 Associated publication: https://doi.org/10.3389/fpsyg.2014.00077
 Participant count: the upstream record text mentions 22 participants (counts as the authors wrote them, possibly per group, experiment or analysis), while the upstream file and folder names carry 42 distinct subject labels. The labels are used as-is; no mapping of labels to participants was added or inferred.
 
@@ -36,7 +36,7 @@ Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering 
 
 ## At a glance
 
-- 42 participant(s); 42 EEG recording(s); task(s): p300; device (sidecar): Biosemi; sampling 512.0 Hz (conversion is signal-identical; details in Conversion above).
+- 42 participant(s); 42 EEG recording(s); task(s): p300; device (sidecar): Biosemi; sampling 512.0 Hz (raw recordings packaged into BIDS; details in Conversion above).
 
 ## Licence basis
 
