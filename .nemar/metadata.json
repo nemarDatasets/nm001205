@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Fast phonetic learning in infants",
-  "description": "EEG recordings from 2-to-3-month-old infants collected during a discrimination test following distributional vowel training. The mismatch response (MMR) was measured in an oddball paradigm to study fast phonetic learning. The data were recorded with a Biosemi ActiveTwo system and are packaged in BIDS format.",
-  "methods_description": "Infant EEG was recorded with a Biosemi ActiveTwo system and downsampled from 8 kHz to 512 Hz with a Biosemi Decimator. Each infant has two recording files, covering the first and second half of the session. The mismatch response was measured in an oddball paradigm during a discrimination test after distributional vowel training.",
+  "description": "EEG recordings from infants collected during a mismatch response (MMR) discrimination test in an oddball paradigm, administered after distributional vowel training. The dataset supports research on fast phonetic learning in 2-to-3-month-old infants. Recordings were acquired with a Biosemi Active Two system and downsampled to 512 Hz, and are packaged here in BIDS format.",
+  "methods_description": "Infant EEG was recorded with a Biosemi Active Two system and downsampled from 8 kHz to 512 Hz using a Biosemi Decimator. The mismatch response was measured in an oddball paradigm during a discrimination test following distributional vowel training. Each infant's recording was split into two files, one per half of the session.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -16,22 +16,19 @@
       "term": "EEG"
     },
     {
+      "term": "infants"
+    },
+    {
       "term": "mismatch response"
     },
     {
       "term": "phonetic learning"
     },
     {
-      "term": "Infant",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D007223"
-    },
-    {
       "term": "oddball paradigm"
     },
     {
-      "term": "distributional learning"
+      "term": "event-related potentials"
     }
   ],
   "related_identifiers": [
@@ -87,5 +84,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "b4e1e10beb3bf2244f470a57eb962c8dcc909bc8f3250d9bd1e0e46e3786d456"
+  "source_hash": "a9730b48d32516b57435d25df0ad458d31f904c9b1d8fa89c01a62cd0ab04199"
 }
