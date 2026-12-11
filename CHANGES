@@ -1,3 +1,6 @@
+1.0.7 2026-12-11
+	- Clarify README At a glance run count wording so participant count is unambiguously 22.
+
 1.0.6 2026-12-11
   - Add explicit verified file counts (22 participants, 42 BDF recordings, 1 task p300, 512 Hz) in README At a glance per UID 223760 and bump Version to 1.0.6.
 

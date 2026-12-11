@@ -36,7 +36,7 @@ Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars with original rec
 
 ## At a glance (verified file counts)
 
-- Exact counts on disk: 22 participants, 42 EEG BDF recordings (no sessions; 2 runs per subject for 20 subjects, 1 run for 2 subjects), 1 task (`p300`), 512.0 Hz, Biosemi.
+- Exact counts on disk: 22 participants, 42 EEG BDF recordings (no sessions; up to 2 runs per subject), 1 task (`p300`), 512.0 Hz, Biosemi.
 
 - 22 participant(s); 42 EEG recording(s); task(s): p300; device (sidecar): Biosemi; sampling 512.0 Hz (raw recordings packaged into BIDS; details in Conversion above).
 
