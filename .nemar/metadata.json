@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Fast phonetic learning in infants",
-  "description": "EEG recordings from 22 infants (2-3 months old) collected during a mismatch response (MMR) oddball discrimination test following distributional vowel training. The data support research on fast phonetic learning in very young infants. Recordings were acquired with a Biosemi Active Two system and downsampled to 512 Hz, and are packaged here in BIDS format.",
-  "methods_description": "EEG was recorded with a Biosemi Active Two system at 8 kHz and downsampled to 512 Hz with a Biosemi Decimator. Infants underwent distributional vowel training followed by a discrimination test using an oddball paradigm to measure the mismatch response. Each infant's recording is split into a first-half and a second-half file.",
+  "description": "EEG recordings from 22 young infants (2-3 months old) collected during a mismatch response (MMR) discrimination test in an oddball paradigm following distributional vowel training. The dataset supports investigation of fast phonetic learning in early infancy. Recordings were acquired with a Biosemi ActiveTwo system and downsampled to 512 Hz, and are packaged here in BIDS format.",
+  "methods_description": "Infant EEG was recorded with a Biosemi ActiveTwo system and downsampled from 8 kHz to 512 Hz using a Biosemi Decimator. The mismatch response was measured in an oddball paradigm during a discrimination test after distributional vowel training. Each infant's recording was split into a first-half and a second-half file.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,10 +19,10 @@
       "term": "infants"
     },
     {
-      "term": "phonetic learning"
+      "term": "mismatch response"
     },
     {
-      "term": "mismatch response"
+      "term": "phonetic learning"
     },
     {
       "term": "oddball paradigm"
@@ -84,5 +84,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "fcb679b152e0f19e36c299e1eae1a79204e72dbba4ed8801a660a20a067c761d"
+  "source_hash": "822483bab0aa157de4a492968389ed7358be82a4588c1b2b796e12b1d1a94b23"
 }
