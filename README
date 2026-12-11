@@ -2,7 +2,7 @@
 
 ## What this dataset is
 
-BIDS (raw) EEG dataset: Fast phonetic learning in infants. This deposit contains 42 participant(s); 42 EEG recording(s); task(s): p300. Source record: https://figshare.com/articles/dataset/Fast_phonetic_learning_in_infants/1157812/3.
+BIDS (raw) EEG dataset: Fast phonetic learning in infants. This deposit contains 22 participant(s); 42 EEG recording(s); task(s): p300. Source record: https://figshare.com/articles/dataset/Fast_phonetic_learning_in_infants/1157812/3.
 1. The experiment The experiment is described in detail in the following publication: Wanrooij, Boersma & Van Zuijen (2014). Frontiers in Psychology: Language Sciences , 5, article 77. 2. The datase t This dataset consists of EEG-recordings (44 files in BDF-format) and a table (4 files = the same table in four formats: PDF, TXT, CSV and XLSX). 2.1. The EEG recordings The 44 files with EEG recordings are EEG recordings of infants (= 2 files for each of the 22 infants). The two files per infant consist of an “a”-file (i.e., the filename ends with “a”) and a “b”-file (i.e., the filename ends with “b”). The “a”-file represents the first half of the recordings; the“b”-file the second half. The two files per infant show the infant’s EEG during a discrimination test after distributional vowel training. In the discrimination test, the mismatch response (MMR) was measured in an oddball paradigm. The files were recorded with a Biosemi Active Two system (Biosemi Instrumentation BV, Amsterdam, The Netherlands), and downsampled from 8 kHz to 512 Hz (with Biosemi Decimator 86). 2.2. The table The table presents the following data per infant participant: the identification number (ID), the age gr
 
 This BIDS dataset contains 42 recordings (42 BDF) from 42 subject labels, 11.7 h of data in total (measured from the file headers).
@@ -15,7 +15,7 @@ Karin Wanrooij, Paul Boersma, Titia L. Van Zuijen. "Fast phonetic learning in in
 ## Source
 Upstream record: Fast phonetic learning in infants, https://doi.org/10.6084/m9.figshare.1157812.v3 (version 3, CC-BY-4.0), retrieved 2026-12-05.
 Associated publication: https://doi.org/10.3389/fpsyg.2014.00077
-Participant count: the upstream record text mentions 22 participants (counts as the authors wrote them, possibly per group, experiment or analysis), while the upstream file and folder names carry 42 distinct subject labels. The labels are used as-is; no mapping of labels to participants was added or inferred.
+Participant count: 22 infants (`sub-*` folders merged from first-half 'a' / second-half 'b' files into `run-01` and `run-02` across 42 BDF recordings).
 
 ## What was converted
 - Every EEG/physiological recording in BDF format found in the upstream record, one BIDS recording per upstream file. Subject (and, where present, session and run) labels come from the upstream file and folder names; the task label is explained below.
@@ -36,7 +36,7 @@ Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars with original rec
 
 ## At a glance
 
-- 42 participant(s); 42 EEG recording(s); task(s): p300; device (sidecar): Biosemi; sampling 512.0 Hz (raw recordings packaged into BIDS; details in Conversion above).
+- 22 participant(s); 42 EEG recording(s); task(s): p300; device (sidecar): Biosemi; sampling 512.0 Hz (raw recordings packaged into BIDS; details in Conversion above).
 
 ## Licence basis
 

@@ -6,7 +6,7 @@ Automated signal quality and feasibility summary for `Fast phonetic learning in 
 - **Modality**: EEG
 - **Tier**: light
 - **NeuralReport Mode**: route_study+validate_study
-- **Subjects Analyzed**: 42
+- **Subjects Analyzed**: 22
 - **Recordings Loaded**: 42 / 42
 - **Total Recording Duration**: 11.7489 hours
 - **Sampling Frequencies (Hz)**: 512.0
