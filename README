@@ -43,3 +43,7 @@ Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars with original rec
 ## Licence basis
 
 The Figshare API record states no licence; the licence of this deposit (CC-BY-4.0) is taken from the DataCite rights of the record's DOI 10.6084/m9.figshare.1157812.v3.
+
+## Subset note
+
+This BIDS release is a 42-recording subset of the 44 BDF files in the pinned Figshare release: the first half for source ID 1013 (run-01) and the second half for source ID 1019 (run-02) were omitted during conversion (only `sub-1013_task-oddball_run-02` and `sub-1019_task-oddball_run-01` are included).
