@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "Fast phonetic learning in infants",
-  "description": "EEG recordings from 22 infants aged 2 to 3 months, collected during a mismatch response (MMR) discrimination test in an oddball paradigm after distributional vowel training. The data support investigation of fast phonetic learning in very young infants. Recordings were made with a Biosemi ActiveTwo system and downsampled to 512 Hz.",
-  "methods_description": "Infant EEG was recorded with a Biosemi ActiveTwo system at 8 kHz and downsampled to 512 Hz with a Biosemi Decimator. The mismatch response was measured in an oddball paradigm during a discrimination test following distributional vowel training. In the original release each infant's recording was split into a first-half file and a second-half file; in this BIDS version these are consolidated as run-01 and run-02.",
+  "description": "EEG recordings from 22 infants collected during a mismatch response (MMR) oddball discrimination test following distributional vowel training. The data were recorded with a Biosemi ActiveTwo system and downsampled to 512 Hz. They support the study of fast phonetic learning in infants aged 2-3 months. This BIDS release packages 42 recordings, with each infant's recording split into two runs.",
+  "methods_description": "Infant EEG was recorded with a Biosemi ActiveTwo system and downsampled from 8 kHz to 512 Hz using a Biosemi Decimator. The mismatch response was measured in an oddball paradigm during a discrimination test after distributional vowel training. Each infant's recording is split into a first-half and a second-half file.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -31,9 +31,9 @@
       "term": "distributional learning"
     },
     {
-      "term": "Event-Related Potentials, P300",
+      "term": "Speech Perception",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D018913"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D013067"
     }
   ],
   "related_identifiers": [
@@ -89,5 +89,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "f238171acb3478229ab48e09e5e085515df616ba6d0ab20e512d9a34d51d07a9"
+  "source_hash": "60b4dd177ecaa854be61c835949f0f87f37ba581aa64c1a0edcff00d737ad119"
 }
