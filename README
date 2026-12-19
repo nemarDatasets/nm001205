@@ -2,7 +2,7 @@
 
 ## What this dataset is
 
-BIDS (raw) EEG dataset: Fast phonetic learning in infants. This deposit contains 22 participant(s); 42 EEG recording(s); task(s): p300. Source record: https://figshare.com/articles/dataset/Fast_phonetic_learning_in_infants/1157812/3.
+BIDS (raw) EEG dataset: Fast phonetic learning in infants. This deposit contains 22 participant(s); 42 EEG recording(s); task(s): oddball. Source record: https://figshare.com/articles/dataset/Fast_phonetic_learning_in_infants/1157812/3.
 1. The experiment The experiment is described in detail in the following publication: Wanrooij, Boersma & Van Zuijen (2014). Frontiers in Psychology: Language Sciences , 5, article 77. 2. The datase t This dataset consists of EEG-recordings (44 files in BDF-format) and a table (4 files = the same table in four formats: PDF, TXT, CSV and XLSX). 2.1. The EEG recordings The 44 files with EEG recordings are EEG recordings of infants (= 2 files for each of the 22 infants). The two files per infant consist of an “a”-file (i.e., the filename ends with “a”) and a “b”-file (i.e., the filename ends with “b”). The “a”-file represents the first half of the recordings; the“b”-file the second half. The two files per infant show the infant’s EEG during a discrimination test after distributional vowel training. In the discrimination test, the mismatch response (MMR) was measured in an oddball paradigm. The files were recorded with a Biosemi Active Two system (Biosemi Instrumentation BV, Amsterdam, The Netherlands), and downsampled from 8 kHz to 512 Hz (with Biosemi Decimator 86). 2.2. The table The table presents the following data per infant participant: the identification number (ID), the age gr
 
 This BIDS dataset contains 42 recordings (42 BDF) from 22 participants (split part-a/part-b files consolidated into run-01/run-02), 11.7 h of data in total (measured from the file headers).
@@ -20,7 +20,7 @@ Participant count: 22 infants (`sub-*` folders merged from first-half 'a' / seco
 ## What was converted
 - Every EEG/physiological recording in BDF format found in the upstream record, one BIDS recording per upstream file. Subject (and, where present, session and run) labels come from the upstream file and folder names; the task label is explained below.
 - EDF/BDF files are copied unmodified (no filtering, resampling or channel removal); only the header date, patient and recording fields were anonymised.
-- The file names carry no task name; the task label `p300` was taken from the upstream record text (the upstream record description names the paradigm 'oddball' ("...t, the mismatch response (MMR) was measured in an oddball paradigm. The files were recorded with a Biosemi..."); no file or folder name carries a task name).
+- The file names carry no task name; the task label `oddball` was taken from the upstream record text (the upstream record description names the paradigm 'oddball' ("...t, the mismatch response (MMR) was measured in an oddball paradigm. The files were recorded with a Biosemi..."); no file or folder name carries a task name).
 
 ## What was left out
 Files of the upstream record that are not recordings are not part of this deposit: 1 .csv file(s); 1 .pdf file(s); 1 .txt file(s); 1 .xlsx file(s). See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
@@ -36,9 +36,9 @@ Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars with original rec
 
 ## At a glance (verified file counts)
 
-- Exact counts on disk: 22 participants, 42 EEG BDF recordings (no sessions; up to 2 runs per subject), 1 task (`p300`), 512.0 Hz, Biosemi.
+- Exact counts on disk: 22 participants, 42 EEG BDF recordings (no sessions; up to 2 runs per subject), 1 task (`oddball`), 512.0 Hz, Biosemi.
 
-- 22 participant(s); 42 EEG recording(s); task(s): p300; device (sidecar): Biosemi; sampling 512.0 Hz (raw recordings packaged into BIDS; details in Conversion above).
+- 22 participant(s); 42 EEG recording(s); task(s): oddball; device (sidecar): Biosemi; sampling 512.0 Hz (raw recordings packaged into BIDS; details in Conversion above).
 
 ## Licence basis
 

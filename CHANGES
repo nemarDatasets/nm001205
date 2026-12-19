@@ -1,3 +1,6 @@
+1.0.10 2026-12-19
+  - Remove remaining P300 and all-source-BDF statements in README; clarify 42-of-44 mismatch-response oddball subset.
+
 1.0.10 2026-12-18
   - Renamed task-p300 to neutral task-oddball across all BIDS files and documented the 42-recording subset (omission of 1013 run-01 and 1019 run-02) in README.
 
