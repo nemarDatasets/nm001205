@@ -2,56 +2,73 @@
 
 ## What this dataset is
 
-BIDS (raw) EEG dataset: Fast phonetic learning in infants. This deposit contains 22 participant(s); 42 EEG recording(s); task(s): oddball. Source record: https://figshare.com/articles/dataset/Fast_phonetic_learning_in_infants/1157812/3.
-1. The experiment The experiment is described in detail in the following publication: Wanrooij, Boersma & Van Zuijen (2014). Frontiers in Psychology: Language Sciences , 5, article 77. 2. The datase t This dataset consists of EEG-recordings (44 files in BDF-format) and a table (4 files = the same table in four formats: PDF, TXT, CSV and XLSX). 2.1. The EEG recordings The 44 files with EEG recordings are EEG recordings of infants (= 2 files for each of the 22 infants). The two files per infant consist of an “a”-file (i.e., the filename ends with “a”) and a “b”-file (i.e., the filename ends with “b”). The “a”-file represents the first half of the recordings; the“b”-file the second half. The two files per infant show the infant’s EEG during a discrimination test after distributional vowel training. In the discrimination test, the mismatch response (MMR) was measured in an oddball paradigm. The files were recorded with a Biosemi Active Two system (Biosemi Instrumentation BV, Amsterdam, The Netherlands), and downsampled from 8 kHz to 512 Hz (with Biosemi Decimator 86). 2.2. The table The table presents the following data per infant participant: the identification number (ID), the age gr
+BIDS raw EEG dataset of 22 infant participants (`sub-1008` to `sub-1044`). It contains 42 BioSemi BDF EEG recordings at 512 Hz, all with task label `oddball`. The recordings come from a mismatch-response (MMR) discrimination test given after distributional vowel training. The total recording duration is about 11.7 hours, measured from the file headers.
 
-This BIDS dataset contains 42 recordings (42 BDF) from 22 participants (split part-a/part-b files consolidated into run-01/run-02), 11.7 h of data in total (measured from the file headers).
+The source is the Figshare record "Fast phonetic learning in infants", version 3 (https://doi.org/10.6084/m9.figshare.1157812.v3). The associated publication is Wanrooij, Boersma & Van Zuijen (2014), Frontiers in Psychology 5:77 (https://doi.org/10.3389/fpsyg.2014.00077).
 
+## Subset: 42 of the 44 upstream BDF files
 
-## Citation and contact
+The upstream record holds 44 BDF EEG files, two per infant (a first-half "a" file and a second-half "b" file). This deposit contains 42 of them:
 
-Karin Wanrooij, Paul Boersma, Titia L. Van Zuijen. "Fast phonetic learning in infants". https://figshare.com/articles/dataset/Fast_phonetic_learning_in_infants/1157812/3. This deposit packages that release into BIDS format.
+- Omitted: the first-half file of source ID 1013 and the second-half file of source ID 1019.
+- Included for those two infants: `sub-1013` `run-02` (second half) and `sub-1019` `run-01` (first half).
+- The reason for the two omissions is not recorded in this repository. No signal reconversion was done for them.
 
-## Source
-Upstream record: Fast phonetic learning in infants, https://doi.org/10.6084/m9.figshare.1157812.v3 (version 3, CC-BY-4.0), retrieved 2026-12-05.
-Associated publication: https://doi.org/10.3389/fpsyg.2014.00077
-Participant count: 22 infants (`sub-*` folders merged from first-half 'a' / second-half 'b' files into `run-01` and `run-02` across 42 BDF recordings).
+The upstream record also contains non-recording files (one .csv, one .pdf, one .txt and one .xlsx, as listed in the earlier conversion notes). These are not part of this deposit. `participants.tsv` lists subject labels only; no demographics are added.
 
-## What was converted
-- Every EEG/physiological recording in BDF format found in the upstream record, one BIDS recording per upstream file. Subject (and, where present, session and run) labels come from the upstream file and folder names; the task label is explained below.
-- EDF/BDF files are copied unmodified (no filtering, resampling or channel removal); only the header date, patient and recording fields were anonymised.
-- The file names carry no task name; the task label `oddball` was taken from the upstream record text (the upstream record description names the paradigm 'oddball' ("...t, the mismatch response (MMR) was measured in an oddball paradigm. The files were recorded with a Biosemi..."); no file or folder name carries a task name).
+Infants with two files in the upstream record appear as two runs (`run-01`, `run-02`). Infants with only one file in the release have only one run.
 
-## What was left out
-Files of the upstream record that are not recordings are not part of this deposit: 1 .csv file(s); 1 .pdf file(s); 1 .txt file(s); 1 .xlsx file(s). See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
+## Naming
 
-## Conversion
+- Subject labels (`sub-<label>`) come from the upstream file and folder names. Each subject is one infant.
+- `task-oddball` comes from the upstream record description, which says the mismatch response was measured in an oddball paradigm. The upstream file names carry no task name. `oddball` is the only task label.
+- There are no session labels.
 
-Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars with original recordings packaged into BIDS. Sidecar sampling frequency: 512.0 Hz.
+## Event triggers
 
-## Licence and ethics status (2026-12-05)
+No `*_events.tsv` files are included in this release. Trigger information is stored in the `Status` channel of each BDF file. In `*_channels.tsv` this channel has type `TRIG` and sampling frequency 512 Hz. Event codes are not decoded or tabulated in this release, and there is no label-to-condition key.
 
-- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
-- Ethics approvals recorded in dataset_description.json: The study protocol was approved by the Ethical Committee of the Faculty of Social and Behavioral Sciences at the University of Amsterdam.
+## Channels and sampling
 
-## At a glance (verified file counts)
+- Each `*_channels.tsv` has 80 rows: 77 `EEG`, 1 `MISC`, 1 `RESP` and 1 `TRIG` (`Status`). The same 80-row table applies to all 42 recordings.
+- The `*_eeg.json` sidecars declare `EEGChannelCount` 77, `MiscChannelCount` 1 and `TriggerChannelCount` 1 (79 in total). No sidecar field counts the `RESP` row.
+- No EOG, ECG or EMG channels are declared.
+- Sampling frequency is 512 Hz for all recordings.
+- The upstream record states that the acquisition chain downsampled the signals from 8 kHz to 512 Hz (Biosemi Decimator) before deposit. This repository does not apply any further filtering, re-referencing or channel removal.
 
-- Exact counts on disk: 22 participants, 42 EEG BDF recordings (no sessions; up to 2 runs per subject), 1 task (`oddball`), 512.0 Hz, Biosemi.
+## Participants
 
-- 22 participant(s); 42 EEG recording(s); task(s): oddball; device (sidecar): Biosemi; sampling 512.0 Hz (raw recordings packaged into BIDS; details in Conversion above).
+`participants.tsv` lists the 22 subject labels in the `participant_id` column. `participants.json` defines that column.
 
-## Licence basis
+## Derivatives
 
-The Figshare API record states no licence; the licence of this deposit (CC-BY-4.0) is taken from the DataCite rights of the record's DOI 10.6084/m9.figshare.1157812.v3.
+`derivatives/neuralreport/` holds NeuralReport 0.1.0 quality-control outputs for this dataset: 42 of 42 recordings loaded, 22 subjects, 512 Hz, 80 channels per recording, bad-channel fraction 0.0625, and QC status PASSED. Those figures describe the derived report only; the raw data are unchanged.
 
-## Subset note
+## Licence and ethics
 
-This BIDS release is a 42-recording subset of the 44 BDF files in the pinned Figshare release: the first half for source ID 1013 (run-01) and the second half for source ID 1019 (run-02) were omitted during conversion (only `sub-1013_task-oddball_run-02` and `sub-1019_task-oddball_run-01` are included).
+- Licence: CC-BY-4.0, as recorded in `dataset_description.json` (`License`). The full text is in `LICENSE`. The licence was taken from the DataCite rights of the upstream DOI.
+- Ethics: `EthicsApprovals` in `dataset_description.json` records "The study protocol was approved by the Ethical Committee of the Faculty of Social and Behavioral Sciences at the University of Amsterdam."
 
-## File Layout
+## Citation
 
-- `dataset_description.json`: BIDS dataset metadata, authorship, `CC-BY-4.0` license, ethics approval, and pinned `SourceDatasets` provenance.
-- `participants.tsv` and `participants.json`: Participant table and column definitions for all 22 infant participants (`sub-1008` through `sub-1044`).
-- `sub-<label>/eeg/`: Raw BioSemi ActiveTwo EEG recordings in BDF format (`*_task-oddball_run-*_eeg.bdf`, 42 recordings total across 22 subjects at 512 Hz) with accompanying `*_eeg.json`, `*_channels.tsv`, and `*_events.tsv` sidecars.
-- `derivatives/neuralreport/`: Automated signal quality reports generated with `neural_report_qc`.
-- `CHANGES`: Revision history.
+Please cite the original data release and associated publication listed in `SourceDatasets` and `ReferencesAndLinks` in `dataset_description.json`.
+
+## Directory layout
+
+- `dataset_description.json`: BIDS dataset metadata, authors, `CC-BY-4.0` licence, ethics approval, pinned `SourceDatasets` (Figshare version 3), and `Version`.
+- `LICENSE`: official CC-BY-4.0 licence text.
+- `README`: this file.
+- `CHANGES`: revision history.
+- `participants.tsv` and `participants.json`: participant table and column definitions for all 22 subjects.
+- `sub-<label>/` (22 folders, `sub-1008` to `sub-1044`):
+  - `sub-<label>_scans.tsv`: scan list with acquisition times (`n/a`).
+  - `eeg/sub-<label>_task-oddball_run-<NN>_eeg.bdf`: the BDF recordings (42 in total).
+  - `eeg/sub-<label>_task-oddball_run-<NN>_eeg.json`: EEG sidecar.
+  - `eeg/sub-<label>_task-oddball_run-<NN>_channels.tsv`: channel table.
+- `derivatives/neuralreport/`: NeuralReport quality-control outputs, a derivative dataset:
+  - `dataset_description.json`, `README.md`, `summary.json`, `report.html`.
+- `.bidsignore`: paths excluded from BIDS validation (`code/`, `sourcedata/`, `derivatives/`, `.nemar/`, `.github/`).
+- `.gitattributes`: keeps metadata, text and derivative files in regular Git.
+- `.gitignore`: ignores `.nemar/`.
+- `.nemar/metadata.json`: NEMAR pipeline metadata.
+- `.github/workflows/`: `bids-validation.yml`, `pr-merge.yml`, `version-check.yml` (CI).

@@ -1,7 +1,11 @@
+1.0.12	2026-12-20
+  - README rewritten to match the files on disk: removed events-table, P300 and all-source-BDF statements; states the 42-of-44 subset, 22 subjects, 80 channel rows per recording (77 EEG, 1 MISC, 1 RESP, 1 TRIG Status), 512 Hz, and trigger location in the Status channel.
+  - Added LICENSE (official CC-BY-4.0 text) and listed it in README.
+
 1.0.11	2026-12-20
   - Remove remaining P300 and all-source-BDF statements in README; clarify 42-of-44 mismatch-response oddball subset.
 
-1.0.10 2026-12-18
+1.0.10	2026-12-18
   - Renamed task-p300 to neutral task-oddball across all BIDS files and documented the 42-recording subset (omission of 1013 run-01 and 1019 run-02) in README.
 
 1.0.9 2026-12-15
