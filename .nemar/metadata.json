@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Fast phonetic learning in infants",
-  "description": "EEG recordings from 22 infants aged 2-3 months collected during a mismatch response (MMR) discrimination test following distributional vowel training. An oddball paradigm was used to probe fast phonetic learning. Recordings were made with a Biosemi ActiveTwo system, downsampled to 512 Hz, and packaged in BIDS format.",
-  "methods_description": "EEG was recorded with a Biosemi ActiveTwo system and downsampled from 8 kHz to 512 Hz using a Biosemi Decimator. The mismatch response was measured in an oddball paradigm after distributional vowel training. Each infant's recording was split into a first-half and a second-half file.",
+  "description": "EEG recordings from 22 infants collected during a mismatch-response (MMR) oddball discrimination test following distributional vowel training. The dataset contains 42 BioSemi BDF recordings at 512 Hz with 77 EEG channels, and trigger information is stored in the Status channel. It supports investigation of fast phonetic learning in 2-to-3-month-old infants.",
+  "methods_description": "Infant EEG was recorded with a BioSemi system (77 EEG channels, 1 misc, 1 response, 1 trigger channel) and downsampled from 8 kHz to 512 Hz with the Biosemi Decimator. The mismatch response was measured in an oddball paradigm after distributional vowel training. Recordings are split into first-half and second-half runs per infant.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,16 +19,31 @@
       "term": "infants"
     },
     {
-      "term": "mismatch response"
+      "term": "phonetic learning"
     },
     {
-      "term": "phonetic learning"
+      "term": "mismatch response"
     },
     {
       "term": "oddball paradigm"
     },
     {
       "term": "distributional learning"
+    },
+    {
+      "term": "Speech Perception",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D013067"
+    },
+    {
+      "term": "Infant",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007223"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -84,5 +99,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "26c3fe82514d0beb2549cf558bd7c34509b2ebb80f28efb35d41b1347a1051b2"
+  "source_hash": "563a7d87f27ac049ce3089647744646c75263888d54311e77028d7e8aace2d1c"
 }
