@@ -67,7 +67,7 @@ Please cite the original data release and associated publication listed in `Sour
   - `eeg/sub-<label>_task-oddball_run-<NN>_channels.tsv`: channel table.
 - `derivatives/neuralreport/`: NeuralReport quality-control outputs, a derivative dataset:
   - `dataset_description.json`, `README.md`, `summary.json`, `report.html`.
-- `.bidsignore`: paths excluded from BIDS validation (`code/`, `sourcedata/`, `derivatives/`, `.nemar/`, `.github/`).
+- `.bidsignore`: paths excluded from BIDS validation (`derivatives/`, `.nemar/`, `.github/`).
 - `.gitattributes`: keeps metadata, text and derivative files in regular Git.
 - `.gitignore`: ignores `.nemar/`.
 - `.nemar/metadata.json`: NEMAR pipeline metadata.
