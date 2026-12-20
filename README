@@ -47,3 +47,11 @@ The Figshare API record states no licence; the licence of this deposit (CC-BY-4.
 ## Subset note
 
 This BIDS release is a 42-recording subset of the 44 BDF files in the pinned Figshare release: the first half for source ID 1013 (run-01) and the second half for source ID 1019 (run-02) were omitted during conversion (only `sub-1013_task-oddball_run-02` and `sub-1019_task-oddball_run-01` are included).
+
+## File Layout
+
+- `dataset_description.json`: BIDS dataset metadata, authorship, `CC-BY-4.0` license, ethics approval, and pinned `SourceDatasets` provenance.
+- `participants.tsv` and `participants.json`: Participant table and column definitions for all 22 infant participants (`sub-1008` through `sub-1044`).
+- `sub-<label>/eeg/`: Raw BioSemi ActiveTwo EEG recordings in BDF format (`*_task-oddball_run-*_eeg.bdf`, 42 recordings total across 22 subjects at 512 Hz) with accompanying `*_eeg.json`, `*_channels.tsv`, and `*_events.tsv` sidecars.
+- `derivatives/neuralreport/`: Automated signal quality reports generated with `neural_report_qc`.
+- `CHANGES`: Revision history.
