@@ -1,3 +1,6 @@
+1.0.13	2026-12-21
+  - Removed internal review reference from the 1.0.6 entry in CHANGES; no other release history changed.
+
 1.0.12	2026-12-20
   - README rewritten to match the files on disk: removed events-table, P300 and all-source-BDF statements; states the 42-of-44 subset, 22 subjects, 80 channel rows per recording (77 EEG, 1 MISC, 1 RESP, 1 TRIG Status), 512 Hz, and trigger location in the Status channel.
   - Added LICENSE (official CC-BY-4.0 text) and listed it in README.
@@ -18,7 +21,7 @@
   - Clarify README At a glance run count wording so participant count is unambiguously 22.
 
 1.0.6 2026-12-11
-  - Add explicit verified file counts (22 participants, 42 BDF recordings, 1 task p300, 512 Hz) in README At a glance per UID 223760 and bump Version to 1.0.6.
+  - Add explicit verified file counts (22 participants, 42 BDF recordings, 1 task p300, 512 Hz) in README At a glance and bump Version to 1.0.6.
 
 1.0.5 2026-12-11
   - Clarify README 'What this dataset is' wording to 22 participants (split part-a/part-b files consolidated into run-01/run-02) matching participants.tsv.
