@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Fast phonetic learning in infants",
-  "description": "EEG recordings from 22 infants collected during a mismatch-response (MMR) oddball discrimination test following distributional vowel training. The dataset contains 42 BioSemi BDF recordings at 512 Hz with 77 EEG channels, and trigger information is stored in the Status channel. It supports investigation of fast phonetic learning in 2-to-3-month-old infants.",
-  "methods_description": "Infant EEG was recorded with a BioSemi system (77 EEG channels, 1 misc, 1 response, 1 trigger channel) and downsampled from 8 kHz to 512 Hz with the Biosemi Decimator. The mismatch response was measured in an oddball paradigm after distributional vowel training. Recordings are split into first-half and second-half runs per infant.",
+  "description": "A BIDS-formatted raw EEG dataset from 22 infants, comprising 42 BioSemi BDF recordings at 512 Hz. Recordings capture mismatch responses (MMR) in an oddball discrimination test following distributional vowel training, addressing fast phonetic learning in 2-to-3-month-old infants. Trigger information is stored in the Status channel of each file.",
+  "methods_description": "EEG was recorded with a BioSemi system (77 EEG channels, 1 MISC, 1 response, 1 trigger/Status channel), downsampled from 8 kHz to 512 Hz with a Biosemi Decimator. Mismatch responses were measured in an oddball paradigm after distributional vowel training. Each infant has up to two recordings (first and second half).",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -31,19 +31,7 @@
       "term": "distributional learning"
     },
     {
-      "term": "Speech Perception",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D013067"
-    },
-    {
-      "term": "Infant",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D007223"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "speech perception"
     }
   ],
   "related_identifiers": [
@@ -99,5 +87,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "563a7d87f27ac049ce3089647744646c75263888d54311e77028d7e8aace2d1c"
+  "source_hash": "ec4390efc0f6a974bf0e31ff59a05403c93023de026b70aec2ae6c4ace55b254"
 }
